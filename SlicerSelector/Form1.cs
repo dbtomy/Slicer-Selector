@@ -32,7 +32,7 @@ namespace SlicerSelector
 
             Controls.Add(new Label
             {
-                Text = "Slicer padrão (Creality Print):",
+                Text = "Slicer padrão:",
                 AutoSize = true,
                 Location = new Point(20, 62)
             });

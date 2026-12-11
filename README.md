@@ -6,7 +6,7 @@ Aplicativo para Windows que escolhe automaticamente qual slicer abrir ao iniciar
 
 - Arquivos cujo nome termina em `_KobraX` podem ser enviados ao Slicer Next.
 - Arquivos cujo nome termina em `_Creator5` podem ser enviados ao Flash Studio.
-- Arquivos que não correspondem a uma regra são enviados ao slicer padrão, por exemplo, o Creality Print.
+- Arquivos que não correspondem a uma regra são enviados ao slicer padrão, por exemplo, o Orca Slicer.
 - A comparação dos sufixos não diferencia maiúsculas de minúsculas. Se mais de uma regra corresponder, o sufixo mais longo tem prioridade.
 - Você pode adicionar quantos sufixos quiser pela interface, associando cada um ao executável de um slicer. Assim, é possível criar regras para outros modelos de impressora ou fluxos de trabalho, sem alterar o código.
 

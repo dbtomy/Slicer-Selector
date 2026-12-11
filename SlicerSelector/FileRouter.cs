@@ -24,7 +24,7 @@ internal static class FileRouter
         if (string.IsNullOrWhiteSpace(slicerPath) || !File.Exists(slicerPath))
             throw new FileNotFoundException(
                 rule is null
-                    ? "Configure o caminho do Creality Print como slicer padrão."
+                    ? "Configure o caminho do slicer padrão."
                     : $"O executável configurado para o sufixo {rule.Suffix} não foi encontrado.",
                 slicerPath);
 
