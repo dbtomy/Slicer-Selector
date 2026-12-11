@@ -15,7 +15,7 @@ Os caminhos dos slicers não vêm predefinidos: configure o caminho de cada exec
 ## Configuração
 
 1. Execute o **Slicer Selector**.
-2. Em **Slicer padrão (Creality Print)**, selecione o executável do slicer que será usado quando não houver uma regra correspondente.
+2. Em **Slicer padrão**, selecione o executável do slicer que será usado quando não houver uma regra correspondente.
 3. Na tabela de regras, informe o sufixo e o executável para cada slicer. Os sufixos `_KobraX` e `_Creator5` são oferecidos como exemplos iniciais.
 4. Use **Adicionar sufixo**, **Remover selecionado** e **Procurar executável...** para editar as regras.
 5. Clique em **Salvar**.
